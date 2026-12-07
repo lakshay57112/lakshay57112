@@ -7,7 +7,7 @@ Final-year BCA student at Chitkara University, who spent an exchange semester at
 - Selected for an AI/ML internship at InAmigos Foundation
 
 ## Projects
-- [Insurithm AI](https://github.com/lakshay57112/insurithm-ai): an agent that drafts evidence-cited appeals for rejected health-insurance claims and waits for a human to approve. It found 15 of 16 needed policy passages against 10 for a plain RAG baseline, and a citation checker drops any claim without a matching quote. Red-team suite for prompt injection, 257 tests  
+- [Insurithm AI](https://github.com/lakshay57112/insurithm-ai) ([live demo](https://insurithm-app.onrender.com)): an agent that drafts evidence-cited appeals for rejected health-insurance claims and waits for a human to approve. It found 15 of 16 needed policy passages against 10 for a plain RAG baseline, and a citation checker drops any claim without a matching quote. Red-team suite for prompt injection, 257 tests  
   `LangGraph` `MCP` `FastAPI` `Gemini` `SQLite`
 - [TaskForge](https://github.com/lakshay57112/taskforge): a pipeline that reads a real repo (pallets/click) and builds verified coding tasks for evaluating AI coding agents. Every task has to prove its hidden tests fail without the feature, pass with it and catch deliberate cheats, then pass a Harbor run in Docker. Built for the Innodata AI Hackathon  
   `Python` `Gemini` `Docker` `Harbor` `GitHub Actions`
