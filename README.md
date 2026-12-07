@@ -13,7 +13,7 @@ Final-year BCA student at Chitkara University, who spent an exchange semester at
   `Python` `Gemini` `Docker` `Harbor` `GitHub Actions`
 - [PathFinder AI](https://github.com/lakshay57112/PATHFINDERAI): career discovery and roadmap platform. 8 LangGraph agents, hybrid RAG, Neo4j graph, FastAPI + Next.js  
   `LangGraph` `Qdrant` `Neo4j` `FastAPI` `Next.js`
-- [SmogSafe](https://github.com/lakshay57112/smogsafe): GenAI assistant that helps Indian families through winter smog. Live AQI for any Indian city, a daily plan around the cleanest hours, and impact numbers worked out in code, not by the LLM  
+- [SmogSafe](https://github.com/lakshay57112/smogsafe) ([live demo](https://smogsafe-app.onrender.com)): GenAI assistant that helps Indian families through winter smog. Live AQI for any Indian city, a daily plan around the cleanest hours, and impact numbers worked out in code, not by the LLM  
   `FastAPI` `Gemini` `Google Search grounding` `JavaScript`
 - [GigSaathi](https://github.com/lakshay57112/gigsaathi): companion app for gig workers, deployed on Render. Top 10 and 4th place at PromptWars Chandigarh  
   `Gemini API` `Render`
